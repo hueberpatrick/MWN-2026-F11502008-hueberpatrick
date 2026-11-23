@@ -2,7 +2,7 @@ https://www.researchgate.net/publication/362463318_NS-3-based_5G_Satellite-Terre
 
 
 
-https://ieeexplore.ieee.org/document/9843098/?utm_source=chatgpt.com
+https://ieeexplore.ieee.org/document/9843098/
 
 
-https://unige.iris.cineca.it/handle/11567/1094313?utm_source=chatgpt.com
+https://unige.iris.cineca.it/handle/11567/1094313
