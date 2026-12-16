@@ -1,0 +1,26 @@
+[HO SUCCESS] Time: 1.20025 s | IMSI: 2 | Target Cell ID: 4 | RNTI: 3
+NS_ASSERT failed, cond="m_dcBit == DATA_PDU", +1.750095531s 2 file=/workspaces/ns-3/contrib/nr/model/nr-pdcp-header.cc, line=103
+NS_FATAL, terminating
+   0# ns3::NrPdcpHeader::Deserialize(ns3::Buffer::Iterator) at /workspaces/ns-3/contrib/nr/model/nr-pdcp-header.cc:103
+   1# ns3::Packet::RemoveHeader(ns3::Header&) at /workspaces/ns-3/src/network/model/packet.cc:285
+   2# ns3::NrPdcp::DoReceivePdu(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-pdcp.cc:208
+   3# ns3::NrPdcpSpecificNrRlcSapUser::ReceivePdcpPdu(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-pdcp.cc:52
+   4# ns3::NrRlcUm::ReassembleAndDeliver(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-rlc-um.cc:860
+   5# ns3::NrRlcUm::ReassembleSnInterval(ns3::nr::SequenceNumber10, ns3::nr::SequenceNumber10) at /workspaces/ns-3/contrib/nr/model/nr-rlc-um.cc:1169
+   6# ns3::NrRlcUm::DoReceivePdu(ns3::NrMacSapUser::ReceivePduParameters) at /workspaces/ns-3/contrib/nr/model/nr-rlc-um.cc:577
+   7# ns3::NrRlcSpecificNrMacSapUser::ReceivePdu(ns3::NrMacSapUser::ReceivePduParameters) at /workspaces/ns-3/contrib/nr/model/nr-rlc.cc:67
+   8# ns3::NrSimpleUeComponentCarrierManager::DoReceivePdu(ns3::NrMacSapUser::ReceivePduParameters) at /workspaces/ns-3/contrib/nr/model/nr-simple-ue-component-carrier-manager.cc:239
+   9# ns3::NrSimpleUeCcmMacSapUser::ReceivePdu(ns3::NrMacSapUser::ReceivePduParameters) at /workspaces/ns-3/contrib/nr/model/nr-simple-ue-component-carrier-manager.cc:104
+  10# ns3::NrUeMac::DoReceivePhyPdu(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-ue-mac.cc:679
+  11# ns3::MacUeMemberPhySapUser::ReceivePhyPdu(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-ue-mac.cc:181
+  12# void std::__invoke_impl<void, void (ns3::NrUePhySapUser::*&)(ns3::Ptr<ns3::Packet>), ns3::NrUePhySapUser*&, ns3::Ptr<ns3::Packet>&>(std::__invoke_memfun_deref, void (ns3::NrUePhySapUser::*&)(ns3::Ptr<ns3::Packet>), ns3::NrUePhySapUser*&, ns3::Ptr<ns3::Packet>&) at /usr/include/c++/13/bits/invoke.h:74
+  13# ns3::DefaultSimulatorImpl::ProcessOneEvent() at /workspaces/ns-3/src/core/model/default-simulator-impl.cc:133
+  14# ns3::DefaultSimulatorImpl::Run() at /workspaces/ns-3/src/core/model/default-simulator-impl.cc:186
+  15# main at /workspaces/ns-3/scratch/final-traffic.cc:729
+  16# __libc_start_call_main at ../sysdeps/nptl/libc_start_call_main.h:58
+  17# __libc_start_main_impl at ../csu/libc-start.c:360
+  18# _start at :0
+  19# 
+
+terminate called without an active exception
+Command 'build/scratch/ns3.46-final-traffic-default --gNbNum=2 --ueCount=4 --simTime=2s --poisson=0 --RngRun=10 --simTag=ue4_mode0_seed10 --outputDir=/workspaces/MWN-2026-F11502008-hueberpatrick/final-project/results' died with <Signals.SIGABRT: 6>.

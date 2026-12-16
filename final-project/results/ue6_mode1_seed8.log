@@ -1,0 +1,59 @@
+[HO SUCCESS] Time: 1.20025 s | IMSI: 2 | Target Cell ID: 4 | RNTI: 5
+Flow 1 (1.0.0.2:49153 -> 7.0.0.6:1235) proto UDP
+  Tx Packets: 15594
+  Tx Bytes:   20396952
+  TxOffered:  101.984760 Mbps
+  Rx Bytes:   12615660
+  Throughput: 63.078300 Mbps
+  Mean delay:  323.297434 ms
+  Mean jitter:  0.143957 ms
+  Rx Packets: 9645
+Flow 2 (1.0.0.2:49154 -> 7.0.0.2:1234) proto UDP
+  Tx Packets: 15675
+  Tx Bytes:   20502900
+  TxOffered:  102.514500 Mbps
+  Rx Bytes:   13828176
+  Throughput: 69.140880 Mbps
+  Mean delay:  139.166307 ms
+  Mean jitter:  0.147910 ms
+  Rx Packets: 10572
+Flow 3 (1.0.0.2:49155 -> 7.0.0.4:1234) proto UDP
+  Tx Packets: 15593
+  Tx Bytes:   20395644
+  TxOffered:  101.978220 Mbps
+  Rx Bytes:   13150632
+  Throughput: 65.753160 Mbps
+  Mean delay:  331.114192 ms
+  Mean jitter:  0.110446 ms
+  Rx Packets: 10054
+Flow 4 (1.0.0.2:49156 -> 7.0.0.7:1235) proto UDP
+  Tx Packets: 15463
+  Tx Bytes:   20225604
+  TxOffered:  101.128020 Mbps
+  Rx Bytes:   12616968
+  Throughput: 63.084840 Mbps
+  Mean delay:  319.706630 ms
+  Mean jitter:  0.143695 ms
+  Rx Packets: 9646
+Flow 5 (1.0.0.2:49157 -> 7.0.0.5:1235) proto UDP
+  Tx Packets: 15415
+  Tx Bytes:   20162820
+  TxOffered:  100.814100 Mbps
+  Rx Bytes:   12615660
+  Throughput: 63.078300 Mbps
+  Mean delay:  320.491979 ms
+  Mean jitter:  0.145975 ms
+  Rx Packets: 9645
+Flow 6 (1.0.0.2:49158 -> 7.0.0.3:1234) proto UDP
+  Tx Packets: 15592
+  Tx Bytes:   20394336
+  TxOffered:  101.971680 Mbps
+  Rx Bytes:   12333132
+  Throughput: 61.665660 Mbps
+  Mean delay:  336.871990 ms
+  Mean jitter:  0.116636 ms
+  Rx Packets: 9429
+
+
+  Mean flow throughput: 64.300190
+  Mean flow delay: 292.754714

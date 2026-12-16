@@ -1,0 +1,32 @@
+[HO SUCCESS] Time: 1.20025 s | IMSI: 2 | Target Cell ID: 1 | RNTI: 2
+Flow 1 (1.0.0.2:49153 -> 7.0.0.4:1235) proto UDP
+  Tx Packets: 15631
+  Tx Bytes:   20445348
+  TxOffered:  102.226740 Mbps
+  Rx Bytes:   20445348
+  Throughput: 102.226740 Mbps
+  Mean delay:  4.929197 ms
+  Mean jitter:  0.086155 ms
+  Rx Packets: 15631
+Flow 2 (1.0.0.2:49154 -> 7.0.0.3:1234) proto UDP
+  Tx Packets: 15348
+  Tx Bytes:   20075184
+  TxOffered:  100.375920 Mbps
+  Rx Bytes:   13720920
+  Throughput: 68.604600 Mbps
+  Mean delay:  142.092296 ms
+  Mean jitter:  0.152218 ms
+  Rx Packets: 10490
+Flow 3 (1.0.0.2:49155 -> 7.0.0.2:1234) proto UDP
+  Tx Packets: 15594
+  Tx Bytes:   20396952
+  TxOffered:  101.984760 Mbps
+  Rx Bytes:   9114144
+  Throughput: 45.570720 Mbps
+  Mean delay:  56.594004 ms
+  Mean jitter:  0.079883 ms
+  Rx Packets: 6968
+
+
+  Mean flow throughput: 72.134020
+  Mean flow delay: 59.292922

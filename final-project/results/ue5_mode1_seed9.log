@@ -1,0 +1,16 @@
+msg="Cannot RX SRS while TX.", +1.200214284s 0 file=/workspaces/ns-3/contrib/nr/model/nr-spectrum-phy.cc, line=1433
+NS_FATAL, terminating
+   0# ns3::NrSpectrumPhy::StartRxSrs(ns3::Ptr<ns3::NrSpectrumSignalParametersUlCtrlFrame> const&) at /workspaces/ns-3/contrib/nr/model/nr-spectrum-phy.cc:1433
+   1# ns3::NrSpectrumPhy::StartRx(ns3::Ptr<ns3::SpectrumSignalParameters>) at /workspaces/ns-3/contrib/nr/model/nr-spectrum-phy.cc:776
+   2# ns3::MultiModelSpectrumChannel::StartRx(ns3::Ptr<ns3::SpectrumValue>, double, ns3::Ptr<ns3::SpectrumSignalParameters>, ns3::Ptr<ns3::SpectrumPhy>, std::map<unsigned int, ns3::Ptr<ns3::SpectrumValue>, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ns3::Ptr<ns3::SpectrumValue> > > > const&) at /workspaces/ns-3/src/spectrum/model/multi-model-spectrum-channel.cc:496
+   3# void std::__invoke_impl<void, void (ns3::MultiModelSpectrumChannel::*&)(ns3::Ptr<ns3::SpectrumValue>, double, ns3::Ptr<ns3::SpectrumSignalParameters>, ns3::Ptr<ns3::SpectrumPhy>, std::map<unsigned int, ns3::Ptr<ns3::SpectrumValue>, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ns3::Ptr<ns3::SpectrumValue> > > > const&), ns3::MultiModelSpectrumChannel*&, ns3::Ptr<ns3::SpectrumValue>&, double&, ns3::Ptr<ns3::SpectrumSignalParameters>&, ns3::Ptr<ns3::SpectrumPhy>&, std::map<unsigned int, ns3::Ptr<ns3::SpectrumValue>, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ns3::Ptr<ns3::SpectrumValue> > > >&>(std::__invoke_memfun_deref, void (ns3::MultiModelSpectrumChannel::*&)(ns3::Ptr<ns3::SpectrumValue>, double, ns3::Ptr<ns3::SpectrumSignalParameters>, ns3::Ptr<ns3::SpectrumPhy>, std::map<unsigned int, ns3::Ptr<ns3::SpectrumValue>, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ns3::Ptr<ns3::SpectrumValue> > > > const&), ns3::MultiModelSpectrumChannel*&, ns3::Ptr<ns3::SpectrumValue>&, double&, ns3::Ptr<ns3::SpectrumSignalParameters>&, ns3::Ptr<ns3::SpectrumPhy>&, std::map<unsigned int, ns3::Ptr<ns3::SpectrumValue>, std::less<unsigned int>, std::allocator<std::pair<unsigned int const, ns3::Ptr<ns3::SpectrumValue> > > >&) at /usr/include/c++/13/bits/invoke.h:74
+   4# ns3::DefaultSimulatorImpl::ProcessOneEvent() at /workspaces/ns-3/src/core/model/default-simulator-impl.cc:133
+   5# ns3::DefaultSimulatorImpl::Run() at /workspaces/ns-3/src/core/model/default-simulator-impl.cc:186
+   6# main at /workspaces/ns-3/scratch/final-traffic.cc:729
+   7# __libc_start_call_main at ../sysdeps/nptl/libc_start_call_main.h:58
+   8# __libc_start_main_impl at ../csu/libc-start.c:360
+   9# _start at :0
+  10# 
+
+terminate called without an active exception
+Command 'build/scratch/ns3.46-final-traffic-default --gNbNum=2 --ueCount=5 --simTime=2s --poisson=1 --RngRun=9 --simTag=ue5_mode1_seed9 --outputDir=/workspaces/MWN-2026-F11502008-hueberpatrick/final-project/results' died with <Signals.SIGABRT: 6>.

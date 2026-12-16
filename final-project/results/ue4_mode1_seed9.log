@@ -1,0 +1,31 @@
+[HO SUCCESS] Time: 1.20025 s | IMSI: 2 | Target Cell ID: 4 | RNTI: 3
+aborted. msg="Unknown IP type", +1.739845531s 2 file=/workspaces/ns-3/contrib/nr/model/nr-net-device.cc, line=249
+NS_FATAL, terminating
+   0# ns3::NrNetDevice::Receive(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-net-device.cc:249
+   1# std::_Function_handler<void (ns3::Ptr<ns3::NrUeNetDevice>, ns3::Ptr<ns3::Packet>), void (ns3::NrNetDevice::*)(ns3::Ptr<ns3::Packet>)>::_M_invoke(std::_Any_data const&, ns3::Ptr<ns3::NrUeNetDevice>&&, ns3::Ptr<ns3::Packet>&&) at :0
+   2# std::_Function_handler<void (ns3::Ptr<ns3::Packet>), ns3::Callback<void, ns3::Ptr<ns3::Packet> >::Callback<void (ns3::NrNetDevice::*)(ns3::Ptr<ns3::Packet>), ns3::Ptr<ns3::NrUeNetDevice>, 0>(void (ns3::NrNetDevice::*)(ns3::Ptr<ns3::Packet>), ns3::Ptr<ns3::NrUeNetDevice>)::{lambda((auto:1&&)...)#1}>::_M_invoke(std::_Any_data const&, ns3::Ptr<ns3::Packet>&&) at :0
+   3# std::function<void (ns3::Ptr<ns3::Packet>)>::operator()(ns3::Ptr<ns3::Packet>) const at /usr/include/c++/13/bits/std_function.h:591
+   4# ns3::MemberNrAsSapUser<ns3::NrEpcUeNas>::RecvData(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-as-sap.h:242
+   5# ns3::NrUeRrc::DoReceivePdcpSdu(ns3::NrPdcpSapUser::ReceivePdcpSduParameters) at /workspaces/ns-3/contrib/nr/model/nr-ue-rrc.cc:660
+   6# ns3::NrPdcpSpecificNrPdcpSapUser<ns3::NrUeRrc>::ReceivePdcpSdu(ns3::NrPdcpSapUser::ReceivePdcpSduParameters) at /workspaces/ns-3/contrib/nr/model/nr-pdcp-sap.h:145
+   7# ns3::NrPdcp::DoReceivePdu(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-pdcp.cc:221
+   8# ns3::NrPdcpSpecificNrRlcSapUser::ReceivePdcpPdu(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-pdcp.cc:52
+   9# ns3::NrRlcUm::ReassembleAndDeliver(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-rlc-um.cc:860
+  10# ns3::NrRlcUm::ReassembleSnInterval(ns3::nr::SequenceNumber10, ns3::nr::SequenceNumber10) at /workspaces/ns-3/contrib/nr/model/nr-rlc-um.cc:1169
+  11# ns3::NrRlcUm::DoReceivePdu(ns3::NrMacSapUser::ReceivePduParameters) at /workspaces/ns-3/contrib/nr/model/nr-rlc-um.cc:577
+  12# ns3::NrRlcSpecificNrMacSapUser::ReceivePdu(ns3::NrMacSapUser::ReceivePduParameters) at /workspaces/ns-3/contrib/nr/model/nr-rlc.cc:67
+  13# ns3::NrSimpleUeComponentCarrierManager::DoReceivePdu(ns3::NrMacSapUser::ReceivePduParameters) at /workspaces/ns-3/contrib/nr/model/nr-simple-ue-component-carrier-manager.cc:239
+  14# ns3::NrSimpleUeCcmMacSapUser::ReceivePdu(ns3::NrMacSapUser::ReceivePduParameters) at /workspaces/ns-3/contrib/nr/model/nr-simple-ue-component-carrier-manager.cc:104
+  15# ns3::NrUeMac::DoReceivePhyPdu(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-ue-mac.cc:679
+  16# ns3::MacUeMemberPhySapUser::ReceivePhyPdu(ns3::Ptr<ns3::Packet>) at /workspaces/ns-3/contrib/nr/model/nr-ue-mac.cc:181
+  17# void std::__invoke_impl<void, void (ns3::NrUePhySapUser::*&)(ns3::Ptr<ns3::Packet>), ns3::NrUePhySapUser*&, ns3::Ptr<ns3::Packet>&>(std::__invoke_memfun_deref, void (ns3::NrUePhySapUser::*&)(ns3::Ptr<ns3::Packet>), ns3::NrUePhySapUser*&, ns3::Ptr<ns3::Packet>&) at /usr/include/c++/13/bits/invoke.h:74
+  18# ns3::DefaultSimulatorImpl::ProcessOneEvent() at /workspaces/ns-3/src/core/model/default-simulator-impl.cc:133
+  19# ns3::DefaultSimulatorImpl::Run() at /workspaces/ns-3/src/core/model/default-simulator-impl.cc:186
+  20# main at /workspaces/ns-3/scratch/final-traffic.cc:729
+  21# __libc_start_call_main at ../sysdeps/nptl/libc_start_call_main.h:58
+  22# __libc_start_main_impl at ../csu/libc-start.c:360
+  23# _start at :0
+  24# 
+
+terminate called without an active exception
+Command 'build/scratch/ns3.46-final-traffic-default --gNbNum=2 --ueCount=4 --simTime=2s --poisson=1 --RngRun=9 --simTag=ue4_mode1_seed9 --outputDir=/workspaces/MWN-2026-F11502008-hueberpatrick/final-project/results' died with <Signals.SIGABRT: 6>.
